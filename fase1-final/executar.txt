@@ -1,0 +1,3 @@
+Linux
+gcc main.c grafo.c
+./a.out /caminho/ate/arquivo/de/leitura
