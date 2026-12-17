@@ -1,0 +1,119 @@
+# Problema 3 - Ao vivo - mapa do Jardim Buriti (bairro ficticio)
+# O mesmo mapa do croqui_aovivo, escrito como operacoes.
+# Acrescentem ao fim deste arquivo as linhas do cartao do grupo, na ordem em que aparecem.
+
+# ---- pontos ----
+PONTO A1
+PONTO A2
+PONTO A3
+PONTO A4
+PONTO A5
+PONTO B1
+PONTO B2
+PONTO B3
+PONTO B4
+PONTO B5
+PONTO C1
+PONTO C2
+PONTO C3
+PONTO C4
+PONTO C5
+PONTO D1
+PONTO D2
+PONTO D3
+PONTO D4
+PONTO D5
+PONTO E1
+PONTO E2
+PONTO E3
+PONTO E4
+PONTO E5
+PONTO UBSNORTE UBS
+PONTO UBSOESTE UBS
+PONTO UBSSUL UBS
+PONTO BECO2
+PONTO CHACARA
+# ---- Rua do Comércio ----
+TRECHO A1 A2 4
+TRECHO A2 A3 3
+TRECHO A3 A4 4
+TRECHO A4 A5 3
+# ---- Rua 12 ----
+TRECHO B1 B2 3
+TRECHO B2 B3 2
+TRECHO B3 B4 3
+TRECHO B4 B5 4
+# ---- Rua do Córrego ----
+TRECHO C1 C2 3
+TRECHO C2 C3 4
+TRECHO C3 C4 3
+TRECHO C4 C5 2
+# ---- Rua da Caixa d'Água ----
+TRECHO D1 D2 4
+TRECHO D2 D3 2
+TRECHO D3 D4 12
+TRECHO D4 D5 3
+# ---- Rua da Horta ----
+TRECHO E1 E2 3
+TRECHO E2 E3 4
+TRECHO E3 E4 3
+TRECHO E4 E5 4
+# ---- Travessa 1 ----
+TRECHO A1 B1 3
+TRECHO B1 C1 11
+# ---- Pinguela da Travessa 1 ----
+TRECHO C1 D1 3
+# ---- Travessa 1 ----
+TRECHO D1 E1 4
+# ---- Avenida da Feira ----
+TRECHO A2 B2 2
+TRECHO B2 C2 3
+# ---- Travessa da Escola ----
+TRECHO A3 B3 3
+TRECHO B3 C3 5
+# ---- Ponte da Escola ----
+TRECHO C3 D3 3
+# ---- Ladeira da Igreja ----
+TRECHO A4 B4 12
+# ---- Travessa da Igreja ----
+TRECHO B4 C4 2
+# ---- Ponte do Córrego ----
+TRECHO C4 D4 3
+# ---- Travessa da Igreja ----
+TRECHO D4 E4 2
+# ---- Travessa 5 ----
+TRECHO A5 B5 3
+TRECHO B5 C5 3
+# ---- Pinguela da Travessa 5 ----
+TRECHO C5 D5 4
+# ---- Travessa 5 ----
+TRECHO D5 E5 5
+# ---- Travessa da Horta ----
+TRECHO D2 E2 3
+# ---- porta da UBS Norte ----
+TRECHO UBSNORTE A2 2
+# ---- porta da UBS Oeste ----
+TRECHO UBSOESTE C1 2
+# ---- porta da UBS Sul ----
+TRECHO UBSSUL E4 3
+# ---- Beco das Mangueiras ----
+TRECHO BECO2 D3 2
+# ---- Estrada da Chácara ----
+TRECHO CHACARA E5 3
+
+#Avisos desta noite
+ALAGA C5 D5
+ALAGA D5 E5
+ALAGA E5 CHACARA
+ALAGA C2 D2
+
+#perguntas da associação
+PASSOS D5 D1
+TEMPO D5 D1
+ROTA D5 D1
+UBSPROX B5
+ISOLADOS
+LIBERA E5 CHACARA
+LIBERA E4 E5
+ISOLADOS
+UBSPROX CHACARA

@@ -1,0 +1,38 @@
+# Exemplo do Problema 3: Roteamento com alagamentos
+# Arquivo de entrada com exemplos de cada comando
+
+# Cadastra pontos
+PONTO PA UBS
+PONTO PB
+PONTO PC UBS
+PONTO PD
+
+# Cadastra trechos (conexões entre pontos)
+TRECHO PA PB 10
+TRECHO PB PC 20
+TRECHO PC PD 15
+TRECHO PA PD 100
+
+# Consultas de distância em passos (número de trechos)
+PASSOS PA PC
+PASSOS PA PD
+
+# Consultas de tempo mínimo em minutos
+TEMPO PA PC
+TEMPO PA PD
+
+# Comanda um trecho para alagado
+ALAGA PA PB
+
+# Consultas após alagamento
+TEMPO PA PC
+PASSOS PA PC
+
+# Libera o trecho
+LIBERA PA PB
+
+# Consulta de UBS mais próxima
+UBSPROX PA
+
+# Lista pontos isolados
+ISOLADOS

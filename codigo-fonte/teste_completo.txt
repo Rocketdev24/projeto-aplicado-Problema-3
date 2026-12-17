@@ -1,0 +1,47 @@
+# Teste completo do Problema 3
+# Cria um pequeno grafo e testa todos os comandos
+
+# Pontos principais
+PONTO PA UBS
+PONTO PB
+PONTO PC UBS
+PONTO PD
+PONTO PE
+
+# Trechos
+TRECHO PA PB 5
+TRECHO PB PC 10
+TRECHO PC PD 3
+TRECHO PD PE 7
+TRECHO PA PE 25
+
+# Respostas esperadas: 5x OK
+OK
+OK
+OK
+OK
+OK
+OK
+
+# Teste de duplicação
+PONTO PA
+TRECHO PA PB
+
+# Respostas esperadas: DUPLICADO, DUPLICADO
+# (descomente se quiser testar)
+# DUPLICADO
+# DUPLICADO
+
+# Teste de invalidade
+PONTO PX
+TRECHO PX PX 10
+TRECHO PA PX 0
+
+# Respostas esperadas: OK, INVALIDO (a==b), INVALIDO (peso<=0)
+# (os pontos acima foram criados, agora testamos)
+
+# Teste de consultas (sem implementação ainda, mas estrutura está pronta)
+# PASSOS PA PC
+# TEMPO PA PC
+# UBSPROX PD
+
