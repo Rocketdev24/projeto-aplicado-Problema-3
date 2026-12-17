@@ -1,0 +1,23 @@
+Alternativa(Linux):
+
+gcc ~/main/c ~/grafo.c
+./a.out ~/carga
+
+Final
+### 1️⃣ Executar com exemplo
+```bash
+cd /tmp/problema-3-rust
+./target/release/problema3 exemplo_entrada.txt
+```
+
+### 2️⃣ Com seu próprio arquivo
+```bash
+./target/release/problema3 seu_arquivo.txt > saída.txt 2> tempo.log
+```
+
+### 3️⃣ Recompilar (se editar código)
+```bash
+cargo build --release
+
+
+
